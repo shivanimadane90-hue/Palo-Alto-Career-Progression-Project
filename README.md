@@ -6,3 +6,5 @@ Documentation
 https://drive.google.com/drive/folders/1trmT2X1PBeB3IHwPZ-e_AOB3u8f2ssCb?usp=sharing
 Excel
 https://drive.google.com/drive/folders/149QRYR_phqPyIJWxrY_OCfc4uT2jcWJv?usp=sharing
+python
+https://drive.google.com/drive/folders/1A47tmM5dhIO2z0qPEKdC1WS0UEXlSIhn?usp=sharing
